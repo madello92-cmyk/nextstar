@@ -1,0 +1,4 @@
+# Exclude source PDF from static web deployment
+*.pdf
+.DS_Store
+Thumbs.db

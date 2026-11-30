@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>미래의 별 NEXTSTAR — 글로벌 헬스케어 크로스보더 플랫폼</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress"></div>
+
+  <!-- =========================================================
+       STICKY HEADER + 4-LANGUAGE SWITCHER
+       ========================================================= -->
+  <header id="site-header" class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-link" aria-label="NEXTSTAR @International">
+        <img src="assets/images/logo-white.png" alt="NEXTSTAR @International" class="brand-logo brand-logo-white">
+        <img src="assets/images/logo-dark.png" alt="NEXTSTAR @International" class="brand-logo brand-logo-dark">
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="#sec-company" data-nav-target="sec-company" data-i18n="nav.company">회사소개</a>
+        <a href="#sec-tech" data-nav-target="sec-tech" data-i18n="nav.tech">핵심기술</a>
+        <a href="#sec-products" data-nav-target="sec-products" data-i18n="nav.products">제품 라인업</a>
+        <a href="#sec-market" data-nav-target="sec-market" data-i18n="nav.market">글로벌 시장</a>
+        <a href="#sec-vision" data-nav-target="sec-vision" data-i18n="nav.vision">기업 비전</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn active" data-lang="ko" aria-pressed="true">한국어</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+          <button type="button" class="lang-btn" data-lang="mn" aria-pressed="false">Монгол</button>
+        </div>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer">
+    <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+      <a href="#sec-company" data-nav-target="sec-company" data-i18n="nav.company">회사소개</a>
+      <a href="#sec-tech" data-nav-target="sec-tech" data-i18n="nav.tech">핵심기술</a>
+      <a href="#sec-products" data-nav-target="sec-products" data-i18n="nav.products">제품 라인업</a>
+      <a href="#sec-market" data-nav-target="sec-market" data-i18n="nav.market">글로벌 시장</a>
+      <a href="#sec-vision" data-nav-target="sec-vision" data-i18n="nav.vision">기업 비전</a>
+    </nav>
+  </div>
+
+  <main id="top">
+    <!-- =========================================================
+         PAGE 1 — HERO COVER
+         ========================================================= -->
+    <section class="hero-section">
+      <div class="hero-inner">
+        <div class="hero-top-row">
+          <div class="hero-tagline" data-i18n="p01.tagline">건강한 장수 / 젊고 아름다운 삶 / 풍요로운 자유 / 가치 있는 인생</div>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-domain" data-i18n="p01.domain">NEXTSTAR.BIO</div>
+          <div class="hero-subtitle" data-i18n="p01.subtitle">글로벌전자상거래</div>
+          <h1 class="hero-title">
+            <span data-i18n="p01.titlePrefix">미래의 별</span>
+            <span class="hero-title-brand" data-i18n="p01.titleBrand">NEXTSTAR</span>
+          </h1>
+          <div class="hero-divider"></div>
+          <div class="hero-badge" data-i18n="p01.badge">GeneAKG®</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 2 — TABLE OF CONTENTS
+         ========================================================= -->
+    <section class="doc-section">
+      <div class="container">
+        <div class="toc-header">
+          <div>
+            <div class="toc-squares" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="toc-heading-wrap">
+              <span class="toc-en" data-i18n="p02.enTitle">CONTENTS</span>
+              <h2 class="toc-title" data-i18n="p02.title">목차 :</h2>
+            </div>
+          </div>
+          <img src="assets/images/logo-dark.png" alt="NEXTSTAR @International" style="height:30px;">
+        </div>
+
+        <div class="toc-grid">
+          <a href="#sec-company" class="toc-card">
+            <div class="toc-card-img-wrap">
+              <img src="assets/images/p02-toc-1-company.jpg" alt="Company Profile">
+            </div>
+            <div class="toc-card-label" data-i18n="p02.items.0">회사소개</div>
+          </a>
+          <a href="#sec-tech" class="toc-card">
+            <div class="toc-card-img-wrap">
+              <img src="assets/images/p02-toc-2-tech.jpg" alt="Key Technology">
+            </div>
+            <div class="toc-card-label" data-i18n="p02.items.1">핵심기술</div>
+          </a>
+          <a href="#sec-products" class="toc-card">
+            <div class="toc-card-img-wrap">
+              <img src="assets/images/p02-toc-3-products.jpg" alt="Product Series">
+            </div>
+            <div class="toc-card-label" data-i18n="p02.items.2">제품 라인업</div>
+          </a>
+          <a href="#sec-market" class="toc-card">
+            <div class="toc-card-img-wrap">
+              <img src="assets/images/p02-toc-4-market.jpg" alt="Global Market">
+            </div>
+            <div class="toc-card-label" data-i18n="p02.items.3">글로벌 시장</div>
+          </a>
+          <a href="#sec-vision" class="toc-card">
+            <div class="toc-card-img-wrap">
+              <img src="assets/images/p02-toc-5-vision.jpg" alt="Corporate Vision">
+            </div>
+            <div class="toc-card-label" data-i18n="p02.items.4">기업 비전</div>
+          </a>
+        </div>
+
+        <div class="toc-timeline-bar" aria-hidden="true">
+          <span class="toc-dot"></span>
+          <span class="toc-dot"></span>
+          <span class="toc-dot"></span>
+          <span class="toc-dot"></span>
+          <span class="toc-dot"></span>
+        </div>
+
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">01</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CHAPTER 01 — COMPANY PROFILE (Page 3)
+         ========================================================= -->
+    <section id="sec-company" class="chapter-banner" style="background-image:url('assets/images/p03-sec01-bg.jpg');">
+      <div class="chapter-banner-inner">
+        <h2 class="chapter-title" data-i18n="p03.title">01. 회사소개</h2>
+        <div class="chapter-en" data-i18n="p03.enTitle">COMPANY PROFILE</div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 4 — NEXTSTAR (SHENZHEN) CROSS-BORDER E-COMMERCE
+         ========================================================= -->
+    <section class="doc-section">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="section-bar-row">
+            <div class="section-bar">
+              <div class="section-bar-title" data-i18n="p04.title">미래의 별 NEXTSTAR (심천) 크로스보더 이커머스 유한공사</div>
+              <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+
+          <div class="p04-hero-img">
+            <img src="assets/images/p04-shenzhen-bridge.jpg" alt="NEXTSTAR Shenzhen Cross-Border E-Commerce">
+          </div>
+
+          <div class="p04-body">
+            <p data-i18n="p04.p1">NextStar 미래의 별은 한국 상장 그룹 산하 Roadmir의 완전 자회사로, 운영 본부는 홍콩 샤톈(沙田)에 위치합니다.</p>
+            <p data-i18n="p04.p2">크로스보더 전자상거래 플랫폼으로서 화장품, 건강기능식품 · 식이보충제, 생활용품 등 다양한 카테고리를 운영합니다.</p>
+            <p data-i18n="p04.p3">모회사의 지원과 자원을 기반으로, 미래의 별 NEXTSTAR는 소비자에게 풍부하고 다양한 상품을 제공하고, 편리한 크로스보더 쇼핑 채널을 구축하며, 이 분야에서 지속적으로 발전하고, 쇼핑 경험을 끊임없이 개선해 나가고 있습니다.</p>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">03</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 5 — KOREA NEXTEYE PARENT COMPANY
+         ========================================================= -->
+    <section class="doc-section alt">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="section-bar-row">
+            <div class="section-bar">
+              <div class="section-bar-title" data-i18n="p05.title">한국 NEXTEYE 모회사 소개</div>
+              <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+
+          <div class="p05-grid">
+            <div class="p05-photo zoomable">
+              <img src="assets/images/p05-nexteye-hq.jpg" alt="Korea NEXTEYE Headquarters">
+            </div>
+
+            <div class="p05-text">
+              <p data-i18n="p05.p1">NEXTEYE는 1998년 9월 29일에 설립되어, 초기에는 산업 자동화 검사 장비의 연구·개발 및 제조에 주력하였습니다. 삼성, LG, 현대자동차 등 주요 기업에 기술을 지원하였으며, 한국 코스닥 시장에 상장하여 해당 분야의 핵심 기업으로 성장하였습니다.</p>
+              <p data-i18n="p05.p2">한국의 저명한 투자기관인 AJUIB 및 Aesthetic International 등으로부터 전략적 투자를 유치한 후, 2010년부터 바이오테크 및 뷰티 산업으로 적극 사업 영역을 확장하였습니다.</p>
+              <div>
+                <div class="p05-list-title" data-i18n="p05.achievementsTitle">주요 전략적 성과는 다음과 같습니다:</div>
+                <ul class="p05-list" data-i18n-list="p05.achievements"></ul>
+              </div>
+              <p data-i18n="p05.p3">2025년, NEXTEYE는 글로벌화 전략을 한층 가속화하여, Roadmir를 통해 중국 선전에 크로스보더 이커머스 법인 NEXTSTAR CHINA를 설립하고, 홍콩 샤톈에 글로벌 운영 본부를 구축하였습니다.</p>
+              <p data-i18n="p05.p4">자사 크로스보더 이커머스 플랫폼은 같은 해 6월 공식 오픈하여, 글로벌 이커머스 사업의 새로운 단계로 진입하였음을 알렸습니다.</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">04</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 6 — HOLDINGS R&D & PRODUCTION BASES
+         ========================================================= -->
+    <section class="doc-section">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="section-bar-row">
+            <div class="section-bar">
+              <div class="section-bar-title" data-i18n="p06.title">회사 - 홀딩스 생산 연구개발 기지</div>
+              <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+
+          <div class="p06-grid">
+            <article class="base-card">
+              <div class="base-card-img zoomable">
+                <img src="assets/images/p06-lab-us-kr.jpg" alt="US-Korea Biotech Lab">
+              </div>
+              <div class="base-card-body">
+                <h3 class="base-card-title" data-i18n="p06.bases.0.title">미·한 바이오테크 과학자 팀</h3>
+                <p class="base-card-desc" data-i18n="p06.bases.0.desc"></p>
+              </div>
+            </article>
+
+            <article class="base-card">
+              <div class="base-card-img zoomable">
+                <img src="assets/images/p06-lab-seoul.jpg" alt="Seoul Cosmedical R&D Institute">
+              </div>
+              <div class="base-card-body">
+                <h3 class="base-card-title" data-i18n="p06.bases.1.title">한국 서울 코스메디컬 연구개발 연구소</h3>
+                <p class="base-card-desc" data-i18n="p06.bases.1.desc"></p>
+              </div>
+            </article>
+
+            <article class="base-card">
+              <div class="base-card-img zoomable">
+                <img src="assets/images/p06-factory-shenzhen.jpg" alt="Shenzhen Cosmetics Factory">
+              </div>
+              <div class="base-card-body">
+                <h3 class="base-card-title" data-i18n="p06.bases.2.title">중국 선전 화장품 공장</h3>
+                <p class="base-card-desc" data-i18n="p06.bases.2.desc"></p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">05</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 7 — NEXTEYE PATENT DISPLAY
+         ========================================================= -->
+    <section class="doc-section alt">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="section-bar-row">
+            <div class="section-bar">
+              <div class="section-bar-title" data-i18n="p07.title">NEXTEYE 특허 진열장</div>
+              <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+
+          <div class="p07-frame zoomable">
+            <img src="assets/images/p07-patent-wall.jpg" alt="NEXTEYE Patent Gallery">
+            <span class="zoom-pill" data-i18n="footer.zoomHint">클릭하여 원본 크기로 보기</span>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">06</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CHAPTER 02 — KEY TECHNOLOGY (Page 8)
+         ========================================================= -->
+    <section id="sec-tech" class="chapter-banner" style="background-image:url('assets/images/p08-sec02-bg.jpg');">
+      <div class="chapter-banner-inner">
+        <h2 class="chapter-title" data-i18n="p08.title">02. 핵심 기술</h2>
+        <div class="chapter-en" data-i18n="p08.enTitle">KEY TECHNOLOGY</div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 9 — 4 WORLD-LEADING CORE BIO TECHNOLOGIES
+         ========================================================= -->
+    <section class="doc-section">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="section-bar-row">
+            <div class="section-bar">
+              <div class="section-bar-title" data-i18n="p09.title">세계를 선도하는 4대 핵심 바이오 기술</div>
+              <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+            <p class="section-bar-sub" data-i18n="p09.subtitle"></p>
+          </div>
+
+          <div class="p09-grid">
+            <article class="tech-card">
+              <div class="tech-card-img">
+                <img src="assets/images/p09-tech-1-life-extend.jpg" alt="Life-Extend Technology">
+              </div>
+              <div class="tech-card-body">
+                <h3 class="tech-card-title" data-i18n="p09.cards.0.title">수명 연장 기술</h3>
+                <div class="tech-card-en" data-i18n="p09.cards.0.en">Life-Extend</div>
+                <div class="tech-card-badge" data-i18n="p09.cards.0.badge">특허 성분 GeneAKG®</div>
+                <p class="tech-card-desc" data-i18n="p09.cards.0.desc"></p>
+              </div>
+            </article>
+
+            <article class="tech-card">
+              <div class="tech-card-img">
+                <img src="assets/images/p09-tech-2-cancer-res.jpg" alt="Cancer-Res Technology">
+              </div>
+              <div class="tech-card-body">
+                <h3 class="tech-card-title" data-i18n="p09.cards.1.title">항암 연구 기술</h3>
+                <div class="tech-card-en" data-i18n="p09.cards.1.en">Cancer-Res</div>
+                <div class="tech-card-badge" data-i18n="p09.cards.1.badge">특허 mTOR 헬라 역전 기술</div>
+                <p class="tech-card-desc" data-i18n="p09.cards.1.desc"></p>
+              </div>
+            </article>
+
+            <article class="tech-card">
+              <div class="tech-card-img">
+                <img src="assets/images/p09-tech-3-anti-age.jpg" alt="Anti-Age Technology">
+              </div>
+              <div class="tech-card-body">
+                <h3 class="tech-card-title" data-i18n="p09.cards.2.title">동안 유지 기술</h3>
+                <div class="tech-card-en" data-i18n="p09.cards.2.en">Anti-Age</div>
+                <div class="tech-card-badge" data-i18n="p09.cards.2.badge">특허 퓨어 히알루론산 및 에이지리스 기술</div>
+                <p class="tech-card-desc" data-i18n="p09.cards.2.desc"></p>
+              </div>
+            </article>
+
+            <article class="tech-card">
+              <div class="tech-card-img">
+                <img src="assets/images/p09-tech-4-bio-tech.jpg" alt="Bio-Tech PowerPulse">
+              </div>
+              <div class="tech-card-body">
+                <h3 class="tech-card-title" data-i18n="p09.cards.3.title">바이오 과학기술</h3>
+                <div class="tech-card-en" data-i18n="p09.cards.3.en">Bio-Tech</div>
+                <div class="tech-card-badge" data-i18n="p09.cards.3.badge">특허 PowerPulse 기술</div>
+                <p class="tech-card-desc" data-i18n="p09.cards.3.desc"></p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">08</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 10 — WORLD TOP 2% SCIENTIST DR. HONG BING ZHANG
+         ========================================================= -->
+    <section class="doc-section alt">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="section-bar-row">
+            <div class="section-bar">
+              <div class="section-bar-title" data-i18n="p10.title">세계 상위 2% 최정상 과학자</div>
+              <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+
+          <div class="p10-grid">
+            <div class="p10-portrait">
+              <img src="assets/images/p10-dr-zhang.jpg" alt="Dr. Hong Bing Zhang">
+            </div>
+
+            <div class="p10-info">
+              <div>
+                <div class="p10-roles">
+                  <div data-i18n="p10.role1">NEXTSTAR 연구개발 총책임자</div>
+                  <div data-i18n="p10.role2">하버드 의학박사</div>
+                </div>
+                <h3 class="p10-name" data-i18n="p10.name">DR. HONG BING ZHANG</h3>
+              </div>
+
+              <div>
+                <div class="p10-study-title" data-i18n="p10.studyTitle">의학 저널에 발표된 동물실험 결과 :</div>
+                <p class="p10-study-desc" data-i18n="p10.studyDesc"></p>
+              </div>
+
+              <ul class="p10-conditions" data-i18n-list="p10.conditions"></ul>
+
+              <div class="p10-beakers">
+                <img src="assets/images/p10-lab-beakers.jpg" alt="Laboratory Research">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">09</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 11 — EVOLUTION OF NUTRIENTS (5 GENERATIONS)
+         ========================================================= -->
+    <section class="doc-section">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="section-bar-row">
+            <div class="section-bar">
+              <div class="section-bar-title" data-i18n="p11.title">영양소 발전 과정</div>
+              <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+            <p class="section-bar-sub" data-i18n="p11.subtitle">세대별 영양소 분류</p>
+          </div>
+
+          <div class="p11-grid">
+            <article class="gen-card">
+              <div class="gen-card-img"><img src="assets/images/p11-gen1-powder.jpg" alt="1st Generation"></div>
+              <div class="gen-card-num" data-i18n="p11.gens.0.gen">1세대</div>
+              <div class="gen-card-pill" data-i18n="p11.gens.0.label">기초 영양형</div>
+              <p class="gen-card-desc" data-i18n="p11.gens.0.desc"></p>
+            </article>
+
+            <article class="gen-card">
+              <div class="gen-card-img"><img src="assets/images/p11-gen2-tablets.jpg" alt="2nd Generation"></div>
+              <div class="gen-card-num" data-i18n="p11.gens.1.gen">2세대</div>
+              <div class="gen-card-pill" data-i18n="p11.gens.1.label">영양 보충형</div>
+              <p class="gen-card-desc" data-i18n="p11.gens.1.desc"></p>
+            </article>
+
+            <article class="gen-card">
+              <div class="gen-card-img"><img src="assets/images/p11-gen3-softgels.jpg" alt="3rd Generation"></div>
+              <div class="gen-card-num" data-i18n="p11.gens.2.gen">3세대</div>
+              <div class="gen-card-pill" data-i18n="p11.gens.2.label">기능 강화형</div>
+              <p class="gen-card-desc" data-i18n="p11.gens.2.desc"></p>
+            </article>
+
+            <article class="gen-card">
+              <div class="gen-card-img"><img src="assets/images/p11-gen4-nmn.jpg" alt="4th Generation"></div>
+              <div class="gen-card-num" data-i18n="p11.gens.3.gen">4세대</div>
+              <div class="gen-card-pill" data-i18n="p11.gens.3.label">세포 수복형</div>
+              <p class="gen-card-desc" data-i18n="p11.gens.3.desc"></p>
+            </article>
+
+            <article class="gen-card featured">
+              <div class="gen-card-img"><img src="assets/images/p11-gen5-geneakg.png" alt="5th Generation GeneAKG"></div>
+              <div class="gen-card-num" data-i18n="p11.gens.4.gen">5세대</div>
+              <div class="gen-card-pill" data-i18n="p11.gens.4.label">유전자 균형형</div>
+              <p class="gen-card-desc" data-i18n="p11.gens.4.desc"></p>
+            </article>
+          </div>
+
+          <div class="toc-timeline-bar" aria-hidden="true" style="margin-top:24px;">
+            <span class="toc-dot"></span>
+            <span class="toc-dot"></span>
+            <span class="toc-dot"></span>
+            <span class="toc-dot"></span>
+            <span class="toc-dot"></span>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">10</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CHAPTER 03 — PRODUCT SERIES (Page 12)
+         ========================================================= -->
+    <section id="sec-products" class="chapter-banner" style="background-image:url('assets/images/p12-sec03-bg.jpg');">
+      <div class="chapter-banner-inner">
+        <h2 class="chapter-title" data-i18n="p12.title">03. 제품 라인업</h2>
+        <div class="chapter-en" data-i18n="p12.enTitle">PRODUCT SERIES</div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 13 — GENEAKG MILESTONE SHOWCASE
+         ========================================================= -->
+    <section class="doc-section">
+      <div class="container">
+        <div class="p13-showcase">
+          <div class="p13-grid">
+            <div>
+              <div class="p13-hero-arc">
+                <div class="p13-eyebrow" data-i18n="p13.eyebrow">항노화의 이정표</div>
+                <div class="p13-display-sub" data-i18n="p13.displaySub">抗衰老里程碑</div>
+                <div class="p13-brand" data-i18n="p13.brand">GeneAKG®</div>
+              </div>
+
+              <div class="p13-bottom-copy">
+                <h3 class="p13-headline" data-i18n="p13.headline">간편하게 8.5-34세 역노화</h3>
+                <div class="p13-rule"></div>
+                <p class="p13-desc" data-i18n="p13.desc"></p>
+                <div class="p13-flow" data-i18n="p13.flow"></div>
+              </div>
+            </div>
+
+            <div class="p13-bottles-wrap">
+              <div class="p13-gender-pills">
+                <span class="gender-pill" data-i18n="p13.male">남성전용</span>
+                <span class="gender-pill" data-i18n="p13.female">여성전용</span>
+              </div>
+              <img src="assets/images/p13-bottles.png" alt="IEONA GeneAKG Men's and Women's Formula">
+            </div>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">12</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 14 — ACTIVATION OF 7 LONGEVITY GENE PROTEINS
+         ========================================================= -->
+    <section class="doc-section alt">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="section-bar-row">
+            <div class="section-bar">
+              <div class="section-bar-title" data-i18n="p14.title">7개 장수 유전자 단백질 활성화</div>
+              <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+
+          <div class="p14-banner">
+            <img src="assets/images/p14-dna-helix.jpg" alt="DNA Helix — 7 Sirtuin Genes">
+          </div>
+
+          <div class="sirt-grid">
+            <div class="sirt-card">
+              <div class="sirt-code" data-i18n="p14.sirts.0.code">SIRT1:</div>
+              <p class="sirt-desc" data-i18n="p14.sirts.0.desc"></p>
+            </div>
+            <div class="sirt-card">
+              <div class="sirt-code" data-i18n="p14.sirts.1.code">SIRT2:</div>
+              <p class="sirt-desc" data-i18n="p14.sirts.1.desc"></p>
+            </div>
+            <div class="sirt-card">
+              <div class="sirt-code" data-i18n="p14.sirts.2.code">SIRT3:</div>
+              <p class="sirt-desc" data-i18n="p14.sirts.2.desc"></p>
+            </div>
+            <div class="sirt-card">
+              <div class="sirt-code" data-i18n="p14.sirts.3.code">SIRT4:</div>
+              <p class="sirt-desc" data-i18n="p14.sirts.3.desc"></p>
+            </div>
+            <div class="sirt-card">
+              <div class="sirt-code" data-i18n="p14.sirts.4.code">SIRT5:</div>
+              <p class="sirt-desc" data-i18n="p14.sirts.4.desc"></p>
+            </div>
+            <div class="sirt-card">
+              <div class="sirt-code" data-i18n="p14.sirts.5.code">SIRT6:</div>
+              <p class="sirt-desc" data-i18n="p14.sirts.5.desc"></p>
+            </div>
+            <div class="sirt-card">
+              <div class="sirt-code" data-i18n="p14.sirts.6.code">SIRT7:</div>
+              <p class="sirt-desc" data-i18n="p14.sirts.6.desc"></p>
+            </div>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">13</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 15 — TWO TRADEMARKS & CERTIFICATIONS
+         ========================================================= -->
+    <section class="doc-section">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="section-bar-row">
+            <div class="section-bar">
+              <div class="section-bar-title" data-i18n="p15.title">회사 - 홀딩스 생산 연구개발 기지</div>
+              <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+
+          <div class="p15-grid">
+            <div class="p15-front-col">
+              <img src="assets/images/p15-bottle-front.png" alt="IEONA Bottle Front">
+              <div class="p15-front-caption">
+                <div data-i18n="p15.frontEn1">Restoring and Maintaining DNA integrity</div>
+                <div data-i18n="p15.frontSub1">(DNA 무결성 복원 및 보존)</div>
+                <div data-i18n="p15.frontEn2" style="margin-top:4px;">Healthy Aging (건강장수)</div>
+              </div>
+              <div class="p15-pillars" data-i18n="p15.pillars">권위 / 합법 / 안전 / 효과</div>
+            </div>
+
+            <div class="p15-back-wrap zoomable">
+              <img src="assets/images/p15-bottle-back.jpg" alt="IEONA Bottle Back Certifications">
+              <span class="bottle-callout who" data-i18n="p15.calloutWho">WHO 인증</span>
+              <span class="bottle-callout us" data-i18n="p15.calloutUs">미국 인증</span>
+              <span class="bottle-callout halal" data-i18n="p15.calloutHalal">할랄인증</span>
+              <span class="bottle-callout korea" data-i18n="p15.calloutKorea">한국제조</span>
+            </div>
+
+            <div class="p15-trademark-box">
+              <div class="p15-tm-header" data-i18n="p15.boxTitle">GeneAKG 제품 병(용기)에 2가지 상표 :</div>
+              <div class="p15-tm-body">
+                <div>
+                  <div class="p15-tm-title" data-i18n="p15.tm1Title">1. IEONA® (이오나)</div>
+                  <p data-i18n="p15.tm1Line1"></p>
+                  <p data-i18n="p15.tm1Line2" style="font-weight:700; color:var(--navy);"></p>
+                </div>
+                <div>
+                  <div class="p15-tm-title" data-i18n="p15.tm2Title">2. GeneAKG®</div>
+                  <p data-i18n="p15.tm2Lead" style="font-weight:600;"></p>
+                  <ul class="p15-tm-list" data-i18n-list="p15.tm2Items"></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">14</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 16 — SCIENTIFIC EVIDENCE & PHASE I CLINICAL TRIAL
+         ========================================================= -->
+    <section class="doc-section alt">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="section-bar-row">
+            <div class="section-bar">
+              <div class="section-bar-title" data-i18n="p16.title">과학적 근거: 인체 임상 연구 결과</div>
+              <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+
+          <div class="p16-grid">
+            <div class="p16-col">
+              <div class="evidence-card">
+                <div class="zoomable">
+                  <img src="assets/images/p16-longevity-news.jpg" alt="Longevity Technology Pilot Study">
+                </div>
+                <a href="https://www.longevity.technology/pdl-announces-results-of-biolo" target="_blank" rel="noopener noreferrer" class="evidence-link" data-i18n="p16.longevityUrl">https://www.longevity.technology/pdl-announces-results-of-biolo</a>
+                <p class="evidence-text" data-i18n="p16.longevityDesc"></p>
+              </div>
+
+              <div class="evidence-card">
+                <div class="evidence-banner" data-i18n="p16.sinclairBanner"></div>
+                <div class="zoomable">
+                  <img src="assets/images/p16-sinclair-tweet.jpg" alt="Dr. David Sinclair Statement">
+                </div>
+                <p class="evidence-text" data-i18n="p16.sinclairDesc"></p>
+              </div>
+            </div>
+
+            <div class="p16-col">
+              <div class="evidence-card">
+                <h3 class="evidence-heading" data-i18n="p16.phase1Title">GeneAKG® 1상 인체 임상시험 결과</h3>
+                <p class="evidence-text" data-i18n="p16.phase1Desc"></p>
+                <div class="zoomable" style="position:relative;">
+                  <img src="assets/images/p16-clinical-reports.jpg" alt="Phase I Clinical Trial Reports">
+                  <span class="zoom-pill" data-i18n="footer.zoomHint">클릭하여 원본 크기로 보기</span>
+                </div>
+              </div>
+
+              <div class="evidence-card">
+                <h3 class="evidence-heading" data-i18n="p16.effectsTitle">GeneAKG®의 신체 각 부위별 효과</h3>
+                <div class="p16-effects-wrap">
+                  <div class="zoomable">
+                    <img src="assets/images/p16-body-effects.jpg" alt="Body Organ Effects Diagram">
+                  </div>
+                  <div>
+                    <div class="p16-effects-lead" data-i18n="p16.effectsLead"></div>
+                    <div class="p16-effects-cols">
+                      <ul data-i18n-list="p16.effectsLeft"></ul>
+                      <ul data-i18n-list="p16.effectsRight"></ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">15</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 17 — WHAT IS GENEAKG?
+         ========================================================= -->
+    <section class="doc-section">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="section-bar-row">
+            <div class="section-bar">
+              <div class="section-bar-title" data-i18n="p17.title">유전자 AKG (Gene AKG) 란 무엇인가?</div>
+              <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+
+          <div class="p17-grid">
+            <div class="p17-cards">
+              <div class="p17-card">
+                <h3 class="p17-card-title" data-i18n="p17.cards.0.title"></h3>
+                <ul data-i18n-list="p17.cards.0.items"></ul>
+              </div>
+
+              <div class="p17-card">
+                <h3 class="p17-card-title" data-i18n="p17.cards.1.title"></h3>
+                <ul data-i18n-list="p17.cards.1.items"></ul>
+                <p class="p17-card-note" data-i18n="p17.cards.1.note"></p>
+              </div>
+
+              <div class="p17-card">
+                <h3 class="p17-card-title" data-i18n="p17.cards.2.title"></h3>
+                <p class="p17-card-lead" data-i18n="p17.cards.2.lead"></p>
+                <ul data-i18n-list="p17.cards.2.items"></ul>
+              </div>
+
+              <div class="p17-card">
+                <h3 class="p17-card-title" data-i18n="p17.cards.3.title"></h3>
+                <ul data-i18n-list="p17.cards.3.items"></ul>
+              </div>
+            </div>
+
+            <div class="p17-right">
+              <div class="p17-right-headline" data-i18n="p17.rightHeadline"></div>
+
+              <div class="p17-diagram-box">
+                <div class="p17-diag-part">
+                  <img src="assets/images/p17-cell-illust.png" alt="Cell Structure Illustration">
+                  <div class="p17-diag-notes">
+                    <div><strong data-i18n="p17.cellNucleus">세포핵</strong></div>
+                    <div>
+                      <strong data-i18n="p17.cellMitoTitle">미토콘드리아:</strong>
+                      <span data-i18n="p17.cellMitoDesc"></span>
+                    </div>
+                    <div>
+                      <strong data-i18n="p17.cellNadTitle">NAD+:</strong>
+                      <span data-i18n="p17.cellNadDesc"></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="p17-diag-part">
+                  <img src="assets/images/p17-chromosome-illust.png" alt="Chromosome Telomere DNA">
+                  <div class="p17-diag-notes">
+                    <div><strong data-i18n="p17.chromTitle"></strong></div>
+                    <p data-i18n="p17.chromDesc1"></p>
+                    <p data-i18n="p17.chromDesc2"></p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 class="p17-journals-title" data-i18n="p17.journalsTitle">GeneAKG® 과학 저널 게재 논문</h3>
+                <div class="p17-journals-img zoomable">
+                  <img src="assets/images/p17-journals.jpg" alt="Nature Chemical Biology, Science, Molecular Cell">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">16</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 18 — HELACELLONE
+         ========================================================= -->
+    <section class="doc-section alt">
+      <div class="container">
+        <div class="p18-showcase">
+          <div class="p18-grid">
+            <div>
+              <h2 class="p18-brand" data-i18n="p18.brand">HELACELLONE</h2>
+              <h3 class="p18-title" data-i18n="p18.title">헬라세포 인삼 음료</h3>
+
+              <div class="p18-features-box">
+                <div class="p18-features-title" data-i18n="p18.featuresTitle">헬라세포 1호 주요 특징:</div>
+                <div class="p18-features-rule"></div>
+                <ul class="p18-features-list" data-i18n-list="p18.features"></ul>
+              </div>
+
+              <div class="p18-patents">
+                <div class="patent-oval">
+                  <span data-i18n="p18.patent1Top">정부특허</span>
+                  <span data-i18n="p18.patent1Mid">GeneAKG</span>
+                  <span class="patent-num" data-i18n="p18.patent1Num"># 0369656.5</span>
+                </div>
+                <div class="patent-oval">
+                  <span data-i18n="p18.patent2Top">정부특허</span>
+                  <span data-i18n="p18.patent2Mid">전류펄스</span>
+                  <span class="patent-num" data-i18n="p18.patent2Num"># 10-2559008</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="p18-product-img">
+              <img src="assets/images/p18-helacellone.png" alt="HELACELLONE Ginseng Beverage">
+            </div>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">17</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 19 — CELL THERAPY CMC: HELA CELL
+         ========================================================= -->
+    <section class="doc-section">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="section-bar-row">
+            <div class="section-bar">
+              <div class="section-bar-title" data-i18n="p19.title">세포 치료법 CMC - 헬라세포(HeLa Cell)</div>
+              <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+            <div class="section-bar-sub">
+              <div data-i18n="p19.sub1" style="font-weight:700; color:var(--ink);"></div>
+              <div data-i18n="p19.sub2"></div>
+            </div>
+          </div>
+
+          <div class="p19-grid">
+            <!-- Col 1: Intro + 15-item Timeline -->
+            <div class="p19-col">
+              <div class="p19-box tinted">
+                <p data-i18n="p19.col1Lead"></p>
+                <p class="p19-highlight" data-i18n="p19.col1Highlight"></p>
+              </div>
+              <div class="p19-box tinted">
+                <ul class="p19-timeline" data-i18n-list="p19.timeline"></ul>
+              </div>
+            </div>
+
+            <!-- Col 2: 70 years + Dolly -->
+            <div class="p19-col">
+              <div class="p19-box">
+                <p data-i18n="p19.col2Summary"></p>
+              </div>
+              <div class="p19-box tinted">
+                <div class="p19-subhead" data-i18n="p19.dollyTitle"></div>
+                <p data-i18n="p19.dollyDesc" style="margin-bottom:8px;"></p>
+                <ul class="p05-list" data-i18n-list="p19.dollyPoints"></ul>
+              </div>
+              <div class="p19-dolly-media">
+                <img src="assets/images/p19-dolly-sheep.jpg" alt="Dolly the Cloned Sheep" class="dolly-main">
+                <img src="assets/images/p19-cell-sphere.png" alt="Cell Sphere" class="dolly-sphere">
+              </div>
+            </div>
+
+            <!-- Col 3: Artificial Organs -->
+            <div class="p19-col">
+              <div class="p19-box navy-head">
+                <div class="p19-navy-banner" data-i18n="p19.organHeader"></div>
+                <div class="p19-navy-body">
+                  <ul class="p19-list" data-i18n-list="p19.organItems"></ul>
+                  <p class="p19-highlight" data-i18n="p19.organClosing"></p>
+                </div>
+              </div>
+              <div class="p19-media-card">
+                <img src="assets/images/p19-artificial-organ.jpg" alt="Artificial Organ R&D">
+              </div>
+            </div>
+
+            <!-- Col 4: NEXTEYE Investment + 7 Traits + HeLa Microscopy -->
+            <div class="p19-col">
+              <div class="p19-box">
+                <div class="p19-subhead" data-i18n="p19.nexteyeTitle"></div>
+                <ul class="p19-list" data-i18n-list="p19.nexteyePoints"></ul>
+              </div>
+              <div class="p19-box tinted">
+                <div class="p19-subhead" data-i18n="p19.traitsTitle"></div>
+                <ul class="p19-list" data-i18n-list="p19.traits"></ul>
+              </div>
+              <div class="p19-media-card">
+                <img src="assets/images/p19-hela-cells.jpg" alt="HeLa Cell Microscopy">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">18</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 20 — 2026 HELA PHASE 2 IMPACT
+         ========================================================= -->
+    <section class="doc-section alt">
+      <div class="container">
+        <div class="p20-banner">
+          <div class="p20-content">
+            <h2 class="p20-headline" data-i18n="p20.headline">2026년, 헬라세포 2단계 임팩트 - 난소세포 및 고환세포 원액 0.1ml</h2>
+            <div class="p20-accent" data-i18n="p20.accent">폐경 없는 시대의 도래!</div>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">19</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 21 — HUITI MICRO-CURRENT PULSE SKINCARE LINE
+         ========================================================= -->
+    <section class="doc-section">
+      <div class="container">
+        <div class="p21-showcase">
+          <h2 class="p21-title" data-i18n="p21.title">HUITI 전류 펄스 항노화 스킨케어 라인 (한국 제조)</h2>
+          <p class="p21-sub" data-i18n="p21.subtitle"></p>
+
+          <ul id="huiti-spec-list" class="p21-top-specs"></ul>
+
+          <div class="p21-lineup-img">
+            <img src="assets/images/p21-huiti-products.png" alt="HUITI Micro-Current Pulse Anti-Aging Skincare Line">
+          </div>
+
+          <div class="p21-pills">
+            <div class="huiti-pill">
+              <span class="huiti-pill-name" data-i18n="p21.items.0.name"></span>
+              <span class="huiti-pill-spec" data-i18n="p21.items.0.spec"></span>
+            </div>
+            <div class="huiti-pill">
+              <span class="huiti-pill-name" data-i18n="p21.items.1.name"></span>
+              <span class="huiti-pill-spec" data-i18n="p21.items.1.spec"></span>
+            </div>
+            <div class="huiti-pill">
+              <span class="huiti-pill-name" data-i18n="p21.items.2.name"></span>
+              <span class="huiti-pill-spec" data-i18n="p21.items.2.spec"></span>
+            </div>
+            <div class="huiti-pill">
+              <span class="huiti-pill-name" data-i18n="p21.items.3.name"></span>
+              <span class="huiti-pill-spec" data-i18n="p21.items.3.spec"></span>
+            </div>
+            <div class="huiti-pill">
+              <span class="huiti-pill-name" data-i18n="p21.items.4.name"></span>
+              <span class="huiti-pill-spec" data-i18n="p21.items.4.spec"></span>
+            </div>
+            <div class="huiti-pill">
+              <span class="huiti-pill-name" data-i18n="p21.items.5.name"></span>
+              <span class="huiti-pill-spec" data-i18n="p21.items.5.spec"></span>
+            </div>
+            <div class="huiti-pill">
+              <span class="huiti-pill-name" data-i18n="p21.items.6.name"></span>
+              <span class="huiti-pill-spec" data-i18n="p21.items.6.spec"></span>
+            </div>
+            <div class="huiti-pill">
+              <span class="huiti-pill-name" data-i18n="p21.items.7.name"></span>
+              <span class="huiti-pill-spec" data-i18n="p21.items.7.spec"></span>
+            </div>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">20</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CHAPTER 04 — GLOBAL MARKET (Page 22)
+         ========================================================= -->
+    <section id="sec-market" class="chapter-banner" style="background-image:url('assets/images/p22-sec04-bg.jpg');">
+      <div class="chapter-banner-inner">
+        <h2 class="chapter-title" data-i18n="p22.title">04. 글로벌 시장</h2>
+        <div class="chapter-en" data-i18n="p22.enTitle">INTERNATIONAL MARKET</div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 23 — INTERNATIONAL MARKET OVERVIEW
+         ========================================================= -->
+    <section class="doc-section">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="section-bar-row">
+            <div class="section-bar">
+              <div class="section-bar-title" data-i18n="p23.title">국제시장 소개</div>
+              <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+
+          <div class="p23-map-canvas">
+            <div class="p23-regions-grid">
+              <article class="region-card">
+                <h3 class="region-title" data-i18n="p23.regions.northAmerica.title">북미 지역 :</h3>
+                <ul class="region-lines" data-i18n-list="p23.regions.northAmerica.lines"></ul>
+              </article>
+
+              <article class="region-card wide">
+                <h3 class="region-title" data-i18n="p23.regions.europe.title">유럽 지역 :</h3>
+                <ul class="region-lines" data-i18n-list="p23.regions.europe.lines"></ul>
+              </article>
+
+              <article class="region-card">
+                <h3 class="region-title" data-i18n="p23.regions.southAmerica.title">남미 지역 :</h3>
+                <ul class="region-lines" data-i18n-list="p23.regions.southAmerica.lines"></ul>
+              </article>
+
+              <article class="region-card">
+                <h3 class="region-title" data-i18n="p23.regions.asia.title">아시아 지역 :</h3>
+                <ul class="region-lines" data-i18n-list="p23.regions.asia.lines"></ul>
+                <h3 class="region-title" style="margin-top:16px;" data-i18n="p23.regions.oceania.title">오세아니아 지역 :</h3>
+                <ul class="region-lines" data-i18n-list="p23.regions.oceania.lines"></ul>
+              </article>
+
+              <article class="region-card">
+                <h3 class="region-title" data-i18n="p23.regions.greaterChina.title">중화권 지역 :</h3>
+                <ul class="region-lines" data-i18n-list="p23.regions.greaterChina.lines"></ul>
+              </article>
+            </div>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">22</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CHAPTER 05 — CORPORATE VISION (Page 24)
+         ========================================================= -->
+    <section id="sec-vision" class="chapter-banner" style="background-image:url('assets/images/p22-sec04-bg.jpg');">
+      <div class="chapter-banner-inner">
+        <h2 class="chapter-title" data-i18n="p24.title">05. 기업 비전</h2>
+        <div class="chapter-en" data-i18n="p24.enTitle">CORPORATE VISION</div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 25 — MANAGEMENT MISSION & 8 CORE VALUES
+         ========================================================= -->
+    <section class="doc-section">
+      <div class="container">
+        <div class="doc-panel">
+          <div class="p25-grid">
+            <!-- Left: Management Mission -->
+            <div>
+              <div class="section-bar-row">
+                <div class="section-bar">
+                  <div class="section-bar-title" data-i18n="p25.missionTitle">경영 미션</div>
+                  <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+                </div>
+              </div>
+
+              <div class="p25-photo-wrap">
+                <img src="assets/images/p25-rugby-team.jpg" alt="Global Social Cross-Border E-Commerce B2C">
+                <div class="p25-photo-caption" data-i18n="p25.photoCaption">글로벌 소셜 크로스보더 이커머스 B2C</div>
+              </div>
+
+              <div class="mission-pillars">
+                <div class="mission-pillar">
+                  <img src="assets/images/p25-icon-1.png" alt="Industry Leadership">
+                  <h4 data-i18n="p25.pillars.0.title">업계 선도</h4>
+                  <p data-i18n="p25.pillars.0.desc"></p>
+                </div>
+                <div class="mission-pillar">
+                  <img src="assets/images/p25-icon-2.png" alt="Global Vision">
+                  <h4 data-i18n="p25.pillars.1.title">글로벌 시야</h4>
+                  <p data-i18n="p25.pillars.1.desc"></p>
+                </div>
+                <div class="mission-pillar">
+                  <img src="assets/images/p25-icon-3.png" alt="Sincerity & Expertise">
+                  <h4 data-i18n="p25.pillars.2.title">진심과 전문성</h4>
+                  <p data-i18n="p25.pillars.2.desc"></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: 8 Core Values -->
+            <div>
+              <div class="section-bar-row">
+                <div class="section-bar">
+                  <div class="section-bar-title" data-i18n="p25.valuesTitle">8대 핵심 가치</div>
+                  <div class="section-bar-stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+                </div>
+              </div>
+
+              <div class="values-grid">
+                <article class="value-card">
+                  <div class="value-num" data-i18n="p25.values.0.num">01</div>
+                  <div class="value-title" data-i18n="p25.values.0.title"></div>
+                  <p class="value-desc" data-i18n="p25.values.0.desc"></p>
+                </article>
+                <article class="value-card">
+                  <div class="value-num" data-i18n="p25.values.1.num">02</div>
+                  <div class="value-title" data-i18n="p25.values.1.title"></div>
+                  <p class="value-desc" data-i18n="p25.values.1.desc"></p>
+                </article>
+                <article class="value-card">
+                  <div class="value-num" data-i18n="p25.values.2.num">03</div>
+                  <div class="value-title" data-i18n="p25.values.2.title"></div>
+                  <p class="value-desc" data-i18n="p25.values.2.desc"></p>
+                </article>
+                <article class="value-card">
+                  <div class="value-num" data-i18n="p25.values.3.num">04</div>
+                  <div class="value-title" data-i18n="p25.values.3.title"></div>
+                  <p class="value-desc" data-i18n="p25.values.3.desc"></p>
+                </article>
+                <article class="value-card">
+                  <div class="value-num" data-i18n="p25.values.4.num">05</div>
+                  <div class="value-title" data-i18n="p25.values.4.title"></div>
+                  <p class="value-desc" data-i18n="p25.values.4.desc"></p>
+                </article>
+                <article class="value-card">
+                  <div class="value-num" data-i18n="p25.values.5.num">06</div>
+                  <div class="value-title" data-i18n="p25.values.5.title"></div>
+                  <p class="value-desc" data-i18n="p25.values.5.desc"></p>
+                </article>
+                <article class="value-card">
+                  <div class="value-num" data-i18n="p25.values.6.num">07</div>
+                  <div class="value-title" data-i18n="p25.values.6.title"></div>
+                  <p class="value-desc" data-i18n="p25.values.6.desc"></p>
+                </article>
+                <article class="value-card">
+                  <div class="value-num" data-i18n="p25.values.7.num">08</div>
+                  <div class="value-title" data-i18n="p25.values.7.title"></div>
+                  <p class="value-desc" data-i18n="p25.values.7.desc"></p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">24</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 26 — GLOBAL TALENT CALL-TO-ACTION
+         ========================================================= -->
+    <section class="doc-section alt">
+      <div class="container">
+        <div class="p26-banner">
+          <div class="p26-content">
+            <div class="p26-l1" data-i18n="p26.line1">생명과학기술로 글로벌 인재를 초대하세요.</div>
+            <div class="p26-l2" data-i18n="p26.line2">함께 전력 질주하여 멀리 앞서 나가고,</div>
+            <div class="p26-l3" data-i18n="p26.line3">한 번의 도전으로 평생의 행복을 만들어 보세요!</div>
+            <p class="p26-l4" data-i18n="p26.line4"></p>
+          </div>
+        </div>
+        <div class="page-meta-bar">
+          <span class="slogan-tag" data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+          <span class="page-num">25</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 27 — CLOSING BANNER & FOOTER
+         ========================================================= -->
+    <footer class="closing-section">
+      <div class="closing-inner">
+        <img src="assets/images/logo-white.png" alt="NEXTSTAR @International" class="closing-logo">
+        <h2 class="closing-quote" data-i18n="p27.quote"></h2>
+        <div class="closing-sub" data-i18n="p27.sub">Exceptional today, promising tomorrow</div>
+      </div>
+
+      <div class="closing-footer-bar">
+        <span data-i18n="footer.slogan">글로벌 헬스케어 크로스보더 플랫폼 구축</span>
+        <span>NEXTSTAR @International · NEXTSTAR.BIO</span>
+      </div>
+    </footer>
+  </main>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close">×</button>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <!-- Translation Dictionaries & App Script (works offline via file:// and on any web server) -->
+  <script src="js/i18n-ko.js"></script>
+  <script src="js/i18n-en.js"></script>
+  <script src="js/i18n-zh.js"></script>
+  <script src="js/i18n-mn.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
