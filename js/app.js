@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const SUPPORTED_LANGS = ["ko", "en", "zh", "mn"];
+  const SUPPORTED_LANGS = ["ko", "en", "zh", "ja"];
   const STORAGE_KEY = "nextstar_lang";
 
   function resolvePath(obj, path) {

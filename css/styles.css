@@ -53,7 +53,10 @@ html[lang="zh"] body {
   font-family: 'Noto Sans SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', sans-serif;
 }
 
-html[lang="mn"] body,
+html[lang="ja"] body {
+  font-family: 'Noto Sans JP', 'Noto Sans', 'Hiragino Sans', 'Yu Gothic', 'Meiryo', sans-serif;
+}
+
 html[lang="en"] body {
   font-family: 'Noto Sans', 'Noto Sans KR', 'Segoe UI', sans-serif;
 }
